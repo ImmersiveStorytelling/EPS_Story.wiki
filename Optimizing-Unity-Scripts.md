@@ -1,6 +1,8 @@
 # Unity Script Performance
 
-### 1. [Consider not using Monobehaviours on everything ](https://forum.unity.com/threads/general-performance-optimization-tips-for-unity.386338/) => Manager script ### REFERE TO MANAGER SCRIPT PAGE
+### 1. [Consider not using Monobehaviours on everything ](https://forum.unity.com/threads/general-performance-optimization-tips-for-unity.386338/)
+
+We can avoid this by using a Manager Script. For an example of the code, [click here](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code-Structure).
 
 ### 2. [Arrays and Lists](https://forum.unity.com/threads/general-performance-optimization-tips-for-unity.386338/)
  - Never use foreach to iterate over a List. It is much slower than for(int i = 0; ......)
