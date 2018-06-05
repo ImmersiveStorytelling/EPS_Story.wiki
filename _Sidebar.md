@@ -4,6 +4,7 @@
 > #### [VR Camera Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Camera-Helmet)
 #### [Filming Academy of Fine Arts Story](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Filming-Academy-of-Fine-Arts-Story)
 #### [Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code)
+> #### [Project Structure](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Project-Structure)
 > #### [Code Structure](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code-Structure)
 > #### [Academy Video Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Academy-Video-Code)
 > #### [Measurement scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measurement-Scripts)
