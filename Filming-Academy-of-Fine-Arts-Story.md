@@ -1,10 +1,10 @@
 For technical purposes, we will analyze the producting process of the video we created.
 
-* [General Explanation of the Story](#idea)
+* [General explanation of the Idea](#idea)
 * [Script](#script)
 * [Analyzing Scenes](#analyze)
 
-## <a name="idea"></a>General Explanation of the Story
+## <a name="idea"></a>General explanation of the Idea
 
 The Academy of Fine Arts is a school guiding student artists through their lives as artists. Students on this school are not being trained by experienced people to perform a specific profession in arts. For becoming an artist, it is about digging into yourself, going through certain experiences, becoming conscious in different ways than rational thinking. Making art is all but rational and it is different for each artist. This school can thus only encourage and guide the students through their personal work.
  
