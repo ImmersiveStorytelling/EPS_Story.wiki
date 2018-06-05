@@ -2,15 +2,15 @@
 
 As part of the final report of this project, we will document the technical part of the project in these wiki pages. This includes the filming, the structuring and the coding. These will then be used as a database for future projects to extract valuable information from.
 
-* Introduction
-* The Executors
-* Goal
+* [Introduction](#intro)
+* [The Executors](#ex)
+* [Goal](#goal)
 
 ### List of Wiki pages
 
 //Wiki pages with links (see sidebar)
 
-## Introduction
+## <a name="intro"></a> Introduction
 
 ### General introduction
 
@@ -29,7 +29,7 @@ The wide range of technology and storytelling created the opportunity for the Ar
 Virtual Reality is a new and very individual way of telling stories of others which forces the viewer to engage in the story. You cut yourself off from the rest of the world by putting on the headset, thus making it possible to fully experience the story. Which is why we think VR is such a powerful tool to tell a story. On which to quote Jessica Lauretti, vice president of RYOT Studio Oath's creative studio: "You can't see anything else. So it does have this ability to transport you to another place, another country, another time." 
 
 
-## The Executors
+## <a name="ex"></a> The Executors
 
 The project as carried out by a group of international students from different backgrounds and disciplines. The project was called “On Discovery in the World of Immersive Storytelling”, or short for school purposes: group “STORY.”
 
@@ -58,7 +58,7 @@ Ruth Stuut | Hanza Hogeschool | Communications and multimedia design
 Ski De Keersmaecker | Artesis Plantijn Hogeschool | Electronics-ICT
 
 
-## Goal
+## <a name="goal"></a> Goal
 
 The goal of this project is to conduct research on producting an immersive video in 360° in VR. Doing this, we have produced a poetic video about the Academy of Fine Arts and created a source of valuable information for research purposes.
 
