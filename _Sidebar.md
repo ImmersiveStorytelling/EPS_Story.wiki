@@ -1,6 +1,6 @@
 #### [Home]()
 #### [Tools]()
-> #### [Skybox Video Player]()
+> #### [Skybox VideoPlayer]()
 > #### [VR Helmet]()
 #### [Filming Academy of Fine Arts Story]()
 #### [Code]()
