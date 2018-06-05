@@ -1,4 +1,4 @@
-This is the new and recommended way to play 360 video's in Unity. The main advantage over the HPV node (working method in a [previous project](https://github.com/ImmersiveStorytelling/DocumentationMasterclass/wiki)) is not having to convert the video's into the large hpv format. The main disadvantage is the lack of a 'play in reverse' button. So if it's necessary, you will need to reverse the video with a video editor of choice.
+This is the new and recommended way to play 360 video's in Unity. The main advantage over the HPV node (working method in a [previous project](https://github.com/ImmersiveStorytelling/DocumentationMasterclass/wiki)) is not having to convert the video's into the large hpv format. The main disadvantage is the lack of a 'play in reverse' button. So if it's necessary, you will need to reverse the video with a video editor of choice, or use a plugin from the Asset Store.
 
 To add the VideoPlayer in Unity following steps are needed:
 1. in the Unity gui  `GameObject >> Video >> Video Player`
