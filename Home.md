@@ -8,7 +8,22 @@ As part of the final report of this project, we will document the technical part
 
 ### List of Wiki pages
 
-//Wiki pages with links (see sidebar)
+* [Home](https://github.com/ImmersiveStorytelling/EPS_Story/wiki)
+* [Tools](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Tools)
+     * [Skybox VideoPlayer](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Skybox-VideoPlayer)
+     * [VR Camera Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Camera-Helmet)
+* [Filming Academy of Fine Arts Story](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Filming-Academy-of-Fine-Arts-Story)
+* [Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code)
+     * [Project Structure](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Project-Structure)
+     * [Code Structure](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code-Structure)
+     * [Academy Video Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Academy-Video-Code)
+     * [Measurement scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measurement-Scripts)
+          * [Measuring Headset Angles (excel)](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measuring-Headset-Angles-(excel))
+     * [MeasureFrameDelay](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/MeasureFrameDelay)
+     * [Experiments](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Experiments)
+          * [Mirror Mimicing](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Mirror-Mimicing)
+          * [Detecting Rectangles in 360](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Detecting-Rectangles-in-360)
+* [Optimizing Unity Scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Optimizing-Unity-Scripts)
 
 ## <a name="intro"></a> Introduction
 
