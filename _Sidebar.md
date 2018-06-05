@@ -1,7 +1,7 @@
 #### [Home](https://github.com/ImmersiveStorytelling/EPS_Story/wiki)
 #### [Tools](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Tools)
 > #### [Skybox VideoPlayer](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Skybox-VideoPlayer)
-> #### [VR Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Helmet)
+> #### [VR Camera Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Camera-Helmet)
 #### [Filming Academy of Fine Arts Story](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Filming-Academy-of-Fine-Arts-Story)
 #### [Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code)
 > #### [Code Structure](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Code-Structure)
