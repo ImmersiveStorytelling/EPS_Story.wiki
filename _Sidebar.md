@@ -4,7 +4,7 @@
 > #### [VR Helmet]()
 #### [Filming Academy of Fine Arts Story]()
 #### [Code]()
-> #### [Structure]()
+> #### [Code Structure]()
 > #### [Academy Video Code]()
 > #### [Measurement scripts]()
 >> #### [Measuring Headset Angles (excel)]()
