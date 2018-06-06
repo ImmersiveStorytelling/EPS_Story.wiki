@@ -52,9 +52,15 @@ Image processing and editing software, which we used to remove the background fr
 
 RAW image processing and correction software. Lightroom was used to process and enhance the pictures of the mannequin.
 
-* #### Adobe Premiere
+* #### Adobe Premiere Pro
 
-The video editing software, part of the Adobe Creative Cloud, which has been used to edit de final video: putting together audio and video with transitions. Also, some video effects have been used, such as color-grading.
+Premiere Pro is a video editing program by Adobe. This program allows you to edit your footage and audio in many different ways, giving you a lot of possibilities for the final product.
+
+Apart from the basic editing possibilities such as cutting, it allows you to do more specific chances such as audio editing, color grading, rescale or zoom the image and a lot of other motion adjustments. Besides the option to edit regular video, it also has the option the edit 360 footage. After the footage being stitched, the more specific editing can be done in Premiere Pro.
+
+This is where we used Premiere Pro for as well. We filmed our footage in random order, and Premiere Pro allows you to cut these parts and put them in the right order. We’ve used the program to correct colors, so the whole video would have a color scheme that is consistent.  
+
+Apart from these basic editing tasks, we’ve used the program to add the voice over and create aesthetically pleasing transitions. 
 
 * #### Magic Bullet Suite
 
