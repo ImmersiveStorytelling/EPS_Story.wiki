@@ -11,16 +11,50 @@ In this section, we will go over the tools we used for researching and creating 
 ### Software
 
 * Unity
+
+This is the software we have used to develop the code for the videos. This programs enables us to build an 'intelligence' to control the behaviour of a video or for meausuring data during a video.
+
+Unity uses C# scripts that can be attached to objects in the scene that will be ran once every frame (Monobehaviour).
+
 * Visual Studio
-* Steam VR
+
+This is the IDE that is connected to Unity were the code is being written in and then attaches the code to Unity.
+
+* SteamVR
+
+SteamVR makes it for us possible to connect the VR gear (HTC Vive) with the video that is being played. SteamVR will detect, calibrate and run the VR setup and we will be able to look around in a video.
+
+Here is [the link](https://github.com/ValveSoftware/steamvr_unity_plugin) to the plugin for the Unity projects.
+
 * VRTK
+
+VRTK is a VR Simulator. We have used this for developing purposes that could speed up the process of coding and also enabled us not to have expensive VR gear to be able to run through the videos. Using this simulator we were then could for each of us continue to work on our own devices and at home.
+
+Here is [the link](https://github.com/thestonefox/VRTK) to the plugin for the Unity projects.
+
 * GoPro VR Player
+
+GoPro VR Player is a quick and easy way to view 360° footage without having to start up Unity. Although it can only run simple files and cannot run through code.
+
 * Autopanel
 * Adobe After Effects
+
+This is an application that has helped us to create the graphic composition of the videos. We have inserted graphics in motion which help the viewer follow the intended points of view. Also, special effects have been used in many of the scenes to increase quality and immerse the viewer into the story. After effects has been used practically with every shot, between the process of stitching and editing. 
+
 * Adobe Photoshop
 * Adobe Premiere
+
+The video editing software, part of the Adobe Creative Cloud, which has been used to edit de final video: putting together audio and video with transitions. Also, some video effects have been used, such as color-grading.
+
 * Magic Bullet Suite
-* ThinkerCAD
+* Pro Tools First
+
+The audio used has been recorded from natural sounds in the Academy. Pro Tools offered us editing tools to fix audio bugs and clean them. Also, has been helpful for other fixing such as edit MIDI notes to perfection, change the tempo, the tone and correct the timing easily. 
+
+* Tinkercad
+
+Tinkercad is an online webservice that lets registered users design their own 3D projects and save them on the cloud for free. It has basic shapes and tools which are perfect for simple projects like building a 3D helmet. The website allows projects to be exported in .STL and .OBJ files for 3D printing and .SVG files for laser cutting. The website also allows you to directly upload your project to your makerbot account.
+
 * Lightroom
 
 ### Online Platforms
