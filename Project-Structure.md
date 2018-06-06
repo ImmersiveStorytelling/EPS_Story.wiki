@@ -1,6 +1,6 @@
 # Project Structure
 
-In order to keep a clean and easy way of working with Unity Projects, we have setup a workingspace and a method that makes it easier, safer and faster to develop.
+In order to keep a clean and easy way of working with Unity Projects, we have set up a working space and a method that makes it easier, safer and faster to develop.
 
 The current version of Unity we are working in is: 2017.3.1f1. 
 
