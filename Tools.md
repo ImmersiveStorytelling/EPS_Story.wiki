@@ -36,17 +36,30 @@ Here is [the link](https://github.com/thestonefox/VRTK) to the plugin for the Un
 
 GoPro VR Player is a quick and easy way to view 360° footage without having to start up Unity. Although it can only run simple files and cannot run through code.
 
-* Autopanel
+* Kolor Autopano Video Pro 2.5
+
+This is 360° Video editing software. We used this to synchronise, stitch, stabilise, and blend the video file from the Garmin cameras.
+
 * Adobe After Effects
 
 This is an application that has helped us to create the graphic composition of the videos. We have inserted graphics in motion which help the viewer follow the intended points of view. Also, special effects have been used in many of the scenes to increase quality and immerse the viewer into the story. After effects has been used practically with every shot, between the process of stitching and editing. 
 
 * Adobe Photoshop
+
+Image processing and editing software, which we used to remove the background from the mannequin photos for the mirror scenes. Furthermore, Photoshop was used to add shadows to these photos.
+
+* Adobe Lightroom
+
+RAW image processing and correction software. Lightroom was used to process and enhance the pictures of the mannequin.
+
 * Adobe Premiere
 
 The video editing software, part of the Adobe Creative Cloud, which has been used to edit de final video: putting together audio and video with transitions. Also, some video effects have been used, such as color-grading.
 
 * Magic Bullet Suite
+
+Magic Bullet Suite is a color correction software, which can be used as a plug-in for both Premiere and After Effects. The software suite consists of various tools, such as Colorista, a typical three-way color correction tool, and Looks, a tool to apply special color effects to the video.
+
 * Pro Tools First
 
 The audio used has been recorded from natural sounds in the Academy. Pro Tools offered us editing tools to fix audio bugs and clean them. Also, has been helpful for other fixing such as edit MIDI notes to perfection, change the tempo, the tone and correct the timing easily. 
@@ -54,8 +67,6 @@ The audio used has been recorded from natural sounds in the Academy. Pro Tools o
 * Tinkercad
 
 Tinkercad is an online webservice that lets registered users design their own 3D projects and save them on the cloud for free. It has basic shapes and tools which are perfect for simple projects like building a 3D helmet. The website allows projects to be exported in .STL and .OBJ files for 3D printing and .SVG files for laser cutting. The website also allows you to directly upload your project to your makerbot account.
-
-* Lightroom
 
 ### Online Platforms
 
