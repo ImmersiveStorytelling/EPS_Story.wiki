@@ -1,1 +1,1 @@
-Code
+In this section we will analyze and explain the code that we have developed for this project.
