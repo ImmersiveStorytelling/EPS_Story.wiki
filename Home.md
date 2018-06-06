@@ -75,5 +75,5 @@ Ski De Keersmaecker | Artesis Plantijn Hogeschool | Electronics-ICT
 
 ## <a name="goal"></a> Goal
 
-The goal of this project is to conduct research on producting an immersive video in 360° in VR. Doing this, we have produced a poetic video about the Academy of Fine Arts and created a source of valuable information for research purposes.
+The goal of this project is to conduct research on producing an immersive video in 360° in VR. Doing this, we have produced a poetic video about the Academy of Fine Arts and created a source of valuable information for research purposes.
 
