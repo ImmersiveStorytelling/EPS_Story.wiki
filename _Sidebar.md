@@ -13,6 +13,7 @@
 > #### [Academy Video Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Academy-Video-Code)
 > #### [Measurement scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measurement-Scripts)
 >> #### [Measuring Headset Angles (excel)](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measuring-Headset-Angles-(excel))
+>> #### [Measuring Headset Angles (heatmap)](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measuring-Headset-Angles-(heatmap))
 >> #### [MeasureFrameDelay](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/MeasureFrameDelay)
 > #### [Experiments](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Experiments)
 >> #### [Mirror Mimicing](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Mirror-Mimicing)
