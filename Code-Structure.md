@@ -6,7 +6,7 @@
 
 In some cases a lot of different scripts are attached to a scene in the Unity project, but are not necessary to be ran all the time. We mainly focused on creating videos, therefore there would mainly run one piece of code at the same time. To keep a good oversight and having the code run clean and efficient, we set up a method where we use a Manager script that handles all other scripts. Only the Manager script inherits from Monobehaviour, meaning that inly the Manager script will be run once every frame. This enables us to choose which script we want to run in the update at any time.
 
-PICTURE
+![picture manager script](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/codestructure_manager.PNG)
 
 ### <a name="manager"></a>Manager
 
@@ -57,6 +57,8 @@ This way we only need to add or adjust a single line in the Manager script witho
 ### <a name="state"></a>State
 
 A state is a script that handles its own unique code that has to be run at a certain moment only, thus in a certain stage of the video which we call state. In order for the Manager script to handle all the states have to behave the same through the same interfaces. Therefore we created an abstract class which will be the parent of all the states that need to inherit from. This way the parent script forces all the subscripts to implement certain interfaces so that the Manager script can handle all of them.
+
+![picture abstract state](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/codestructure_abstractstate.PNG)
 
 To see the complete code and explanation of the AbstractState script, [click here](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Abstract-State-Script).
 
