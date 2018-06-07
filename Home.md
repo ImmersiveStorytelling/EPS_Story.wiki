@@ -2,6 +2,8 @@
 
 As part of the final report of this project, we will document the technical part of the project in these wiki pages. This includes the filming, the structuring and the coding. These will then be used as a database for future projects to extract valuable information from.
 
+The final report is included in the repo which contains all the important and valuable documentation that we gathered during the project (including a immersion guide for 360° videos).
+
 * [Introduction](#intro)
 * [The Executors](#ex)
 * [Goal](#goal)
