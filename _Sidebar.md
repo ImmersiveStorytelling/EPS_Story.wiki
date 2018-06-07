@@ -18,4 +18,5 @@
 > #### [Experiments](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Experiments)
 >> #### [Mirror Mimicing](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Mirror-Mimicing)
 >> #### [Detecting Rectangles in 360](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Detecting-Rectangles-in-360)
+#### [Immersion Guide for 360° Videos](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Immersion-Guide-for-360%C2%B0-Videos)
 #### [Optimizing Unity Scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Optimizing-Unity-Scripts)
