@@ -31,6 +31,9 @@ To see the correct sequence and full script, [click here](https://github.com/Imm
 ## <a name="analyze"></a>Analyzing Scenes
 
 ### <a name="0"></a>0. i - iiii Painting
+
+![academy 0](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_0.PNG)
+
 * Story:
 
 In the story the whole perspective will be of an artist creating, thus searching in him/herself. This is done through the perspective of a painter painting a self portrait. In the beginning we start with an empty canvas, which stands for the nothingness from which is build a work of art. It has no boundaries (in this case the canvas). The further we go into the story, the further the painting will progress until in the last painting scene it is finished.
@@ -52,6 +55,9 @@ In one of the scenes we used the [VR Camera Helmet](https://github.com/Immersive
 TODO
 
 ### <a name="1"></a>1. Shot tv person dying
+
+![academy 1](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_1.PNG)
+
 * Story:
 
 This scene stands for the dying or the dissapearing of life which connects with the story where the sparks dissapears into the distance. In the video you see a person dying and the audio is a beep of the heart's activity of the dying person, which then when the person is death, plays as one long beep.
@@ -69,6 +75,9 @@ We placed the camera between the two works of art so they would both be clearly 
 TODO
 
 ### <a name="2"></a>2. Black room window open
+
+![academy 2](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_2.PNG)
+
 * Story:
 
 We chose this video for this scene because of the absence of light, thus the absence of warmth. Everything in the scene grows dark and cold, the same as the black room which could be completely darkened and felt chill when it was completely sealed off.
@@ -86,6 +95,9 @@ We searched for an interesting location to put the camera and stared filming for
 TODO
 
 ### <a name="3"></a>3. Mirror scene fashion department
+
+![academy 3](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_3.PNG)
+
 * Story:
 
 Here we used different locations in an interesting room with a big amount of little details, where three we would quickly show after each other. This connects with the part of 'feeling overwhelmed'. Then after the jumping through the different locations, we suddenly stop in the middle of the room in front of a mirror. In this mirror is a mannequin standing reflecting you (the observer is shown as a mannequin him/herself). The mannequin in the mirror has a rotating head, and will rotate together with the rotation of the observer. This part connects with the following line: "Another bit of ash resembling me looks back at me, returning the same blank expression on its grey face". The mannequin stands for the standing still in the story as well, meaning that you yourself could be the cause of not moving forward. It is you that has to break through your own wall, your own boundaries. After an amount of time of 'reflection', the story then starts leaping through the room again, showing three location quickly after each other that also connect the next sentence of never 'thriving' again.
@@ -107,6 +119,9 @@ For further explanation of the execution of this idea and the code, [click here]
 TODO
 
 ### <a name="4"></a>4. Welding scene
+
+![academy 4](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_4.PNG)
+
 * Story:
 
 This scene connects with the text that goes about bright lights, explosions and cracking from the heat. This really fits with the welding that you we see observer from the inside of the work of art. When the welding spark stops, there is a moment that the metal glow yellow bright exactly as in the next sentence (which will be said at that exact moment it is happening). When the yellow glow wears off, it will then exactly go in sync with the next sentence: "Now we are grey, vaguely forgotten shapes." 
@@ -126,6 +141,9 @@ We put the camera on a small see-through box and put it inside the work of art t
 TODO
 
 ### <a name="5"></a>5. Time-lapse sculpturing
+
+![academy 5](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_5.PNG)
+
 * Story:
 
 This time-lapse where there is a model in the middle with students of sculpture building his head in clay, stands for the part where there is an endless times of 'me': "Nothing than me in front of me and me behind of me. A million times of me. An endless times me."
@@ -145,6 +163,9 @@ Above the model was a plug hanging from the ceiling on which we tied the camera.
 TODO
 
 ### <a name="6"></a>6. Running through corridor
+
+![academy 6](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_6.PNG)
+
 * Story:
 
 This scene connects to the story in that way both the sentences being told and the footage being shown are really energetically. It is both a running process that is happening: running through the corridor and "The whole wire of me bursting into one sole fierce eruption." 
@@ -164,6 +185,9 @@ For this we used the [VR Camera Helmet](https://github.com/ImmersiveStorytelling
 TODO
 
 ### <a name="7"></a>7. Time-lapse Wintergarden exhibition break off and building
+
+![academy 7](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_7.PNG)
+
 * Story:
 
 In this part of the story it is about that you have to get yourself out of the way in order to grow, to become a new you. Not about standing yourself in the way, but set yourself around to make place for more experiences. That is why we shot a scene where an exhibition is being broken down to build a new one that is being set up.
@@ -183,6 +207,9 @@ We also filmed this in time-lapse, taking a picture every 2 seconds. This made i
 TODO
 
 ### <a name="8"></a>8. Winter Garden performance
+
+![academy 8](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_8.PNG)
+
 * Story:
 
 This performances that is happening requires the interaction of the observers. By that interaction, the observers become part of the art performance thus become part of the whole. This connects to piece in the story: "If only I had seen sooner it was everyone me together that created the spark thriving." Looking at all those different observer taking part in the performance, we can see that only all of them together created the performance. And thus not only the artist (current 'me') but everyone together creating the 'thriving spark'.
