@@ -164,7 +164,7 @@ TODO
 
 ### <a name="6"></a>6. Running through corridor
 
-![academy 6](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_6.PNG)
+![academy 6](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_6.jpg)
 
 * Story:
 
