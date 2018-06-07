@@ -19,12 +19,10 @@ public class MeasureFrameDelayScript : MonoBehaviour {
     long highestDelay = 0;
     long fpsToAim = 0;
 
-
 	void Start () {
         UnityEngine.Debug.Log("Start");
         swIntervals.Start();
 	}
-
 
 	void Update () {
         swIntervals.Stop();
