@@ -1,6 +1,12 @@
 # Mimicing Mirror
 
 * [Idea](#idea)
+* [Technical ](#tech)
+     * [Tracking Headset Movement](#track)
+     * [Image Loader](#image)
+     * [Overlay Unity](#image)
+
+## <a name="idea"></a> Idea
 
 One of the succesful experiment we have conducted, and have used in our final result, is the experiment we called the mimicing mirror. In traditional movies working with mirrors always had a special trick to it in order to avoid the camera itself being reflected in the mirror. Workarounds for this could be filming at an angle, or even by completely removing the mirror and have a doppelganger mimicing the actor's movements. There are many tricks to it. 
 
@@ -10,12 +16,6 @@ We developed a solution by experimenting with an idea that was better than expec
 
 In the experiment we used the movement of the head according the X- and Y-axis (up/down & left/right). In the final result we only used the Y-axis (left/right) because instead of a person, we used a mannequin that could only rotate its head left and right. For both it is the same way of working, explained below.
 
-* [Technical ](#tech)
-     * [Tracking Headset Movement](#track)
-     * [Image Loader](#image)
-     * [Overlay Unity](#image)
-
-## <a name="idea"></a> Idea
 ## <a name="tech"></a> Technical
 ### <a name="track"></a> Tracking Headset Movement
 ### <a name="image"></a> Image Loader
