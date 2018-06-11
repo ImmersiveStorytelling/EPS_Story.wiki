@@ -70,7 +70,7 @@ public class VideoScript : MonoBehaviour
 
 Through the Unity GUI (see picture below), we can add an amount of rectangles that we will put somewhere on the 360° footage, so that once we look in a certain rectangle, a specific shot is being played. Through the GUI we can also adjust the size of the rectangles. So for example, if we have 3 rectangles 1,2 and 3 and the observer looks in rectangle n° 2, the video will be played that is named 2. This way we can add as many rectangles as we need.
 
-![picture gui](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/angles_rectangles.PNG)
+![picture gui](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/angles_rectangles.PNG) ![picture drawing](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/angle_drawing.PNG)
 
 The code (the explanation of the detecting rectangles code, you can find [here](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Detecting-Rectangles-in-360)):
 
