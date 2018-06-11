@@ -294,8 +294,16 @@ public class ImageLoaderScript : MonoBehaviour
 
 So far we have made everything possible to work this experiment out, except for the actual displaying of the image on top of the 360° footage covering the camera.
 
+![Picture overlaid onto 360 content](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/Unity_OverlayPicture.JPG)
+
 To achieve this, we found a way to overlay the video with the transparent images live during playback in Unity. Originally, the VideoPlayer renders onto a RenderTexture, which is directly used as a skybox.
+
+![Target the camera to render to a new texture](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/Unity_RenderTarget.jpg)
 
 We added an extra layer into this project. Now the VideoPlayer renders to a Texture, which is displayed in equirectangular projection on a flat panel. Another panel with the transparent photo is put in front of this panel. Then an orthographic camera films the two panels and outputs this to the skybox.
 
+![Orthographic camera filming composed scene](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/Unity_CompositeCamera.JPG)
+
 It is important to note here that the composite panels have to be on a separate layer, so you can set the main VR camera to ignore this layer and only film the skybox.
+
+![Composite Panel on a separate Layer](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/Unity_Layer.jpg)
