@@ -22,7 +22,7 @@ Resulted from our research, we created an immersion guide for 360° videos (this
 ## <a name="disturb-immersion"></a>What does disturb immersion? 
 
 Many factors can disturb the immersion of a video and impede the feeling of being present. We listed some examples: 
-* if you feel way to big or way to small 
+* if you feel way too big or way too small 
 * if there are sudden cuts and it’s getting obvious that you’re in a video 
 * if visual effects look unrealistic 
 * if the video is not stable 
