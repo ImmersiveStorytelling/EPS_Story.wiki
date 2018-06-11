@@ -6,7 +6,7 @@ This wart part of an idea for a scene which we not have fully developed because 
 
 The idea was that you were standing in a room, and when you would look at a certain point in the video for a small amount of time, the video would zoom in on that specific point so that you were able to get a better look (through an image with a higher resolution).
 
-The basic code though, has been written and can be reused for other purposes. 
+The basic code though, has been written and can be reused for other purposes. We used it in a piece of code where we can switch shots depending on which rectangles the observer is looking at. [Click here ](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Switch-Video-On-Looking-Angles---Soft-Cut) for the code.
 
 ### The code
 
@@ -147,4 +147,3 @@ public class VideoScript : MonoBehaviour {
     int durationForShowingPicture = 5000; //2 seconds
 }
 ```
-
