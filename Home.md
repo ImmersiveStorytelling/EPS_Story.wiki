@@ -23,6 +23,7 @@ The final report is included in the repo which contains all the important and va
           * [Abstract State Script](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Abstract-State-Script)
           * [Example State Script](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Example-State-Script)
      * [Academy Video Code](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Academy-Video-Code)
+     * [Switch Video On Looking Angles](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Switch-Video-On-Looking-Angles---Soft-Cut)
      * [Measurement scripts](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measurement-Scripts)
           * [Measuring Headset Angles (excel)](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measuring-Headset-Angles-(excel))
           * [Measuring Headset Angles (heatmap)](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Measuring-Headset-Angles-(heatmap))
