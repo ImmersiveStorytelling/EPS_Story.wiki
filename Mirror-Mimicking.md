@@ -30,7 +30,7 @@ Here we tackle the first issue: hide the camera from the footage. Since we want 
 
 As the example in the picture below we must have a total of 35 pictures (7 left to right, 5 up to down). For each rectangle drawn, a picture must be taken of the body looking at those angles of that rectangular and this for each recatngle.
 
-PICTURE
+![picture footage](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/mirrormimicing_footage.PNG)
 
 For a smooth movement of reflection in the final result, we have taken for the y-axis (left to right) a total of 29 pictures (and none for the x-axis since the mannequin could not move its head up and down). So with having both the mannequin and the camera in a fixed position (!!any movement of both will disturb the movement), we moved the head moving bit by bit until we have taken 29 pictures from complelety looking left to completely looking right.
 Then two more things have to be done to continue the process:
@@ -99,7 +99,7 @@ public class VideoScript : MonoBehaviour {
     //set an upper boundary as well. We calculate this by increasing the lower boundary with the spread (lenght the the 
     //axis.
     //We do have to keep in mind that when we reach 360°, it will jump back to 0°, meaning that we need to take this into
-    //account in our calculations (see picture below code for easier understanding).
+    //account in our calculations (SEE PICTURE BELOW FOR BETTER UNDERSTANDING (Github Wiki)).
     private float setUpperBoundary(float low, float zp, float sp)
     {
         float up = low + sp;
@@ -191,7 +191,10 @@ public class VideoScript : MonoBehaviour {
 }
 
 ```
-PICTURE BORDERS
+
+Picture for better understanding for calculations with the borders in the function setUpperBoundary():
+![picture borders](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/mirrormimicing_borders.PNG)
+![rectangle drawing](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/rectangle_drawing.PNG)
 
 ### <a name="image"></a> Image Loader
 
