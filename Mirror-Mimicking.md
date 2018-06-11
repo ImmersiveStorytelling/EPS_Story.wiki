@@ -110,8 +110,8 @@ public class VideoScript : MonoBehaviour {
         return up;
     }
 
-    //mimicFrame is a vector with its variables being the coordinates for the frames. We pass the mimicFrame through the 
-    //function to play the frame
+    //mimicFrame is a vector with its variables being the coordinates for the frames (pictures of the body). We pass the mimicFrame through the 
+    //function to get the coordinates of the frame to play.
     private void setHeadFrame()
     {
         mimicFrame.x = checkRasterForFrame(vRefUpper.x, vRefLower.x, vAngle.x, NumberOfFrames.x, Vsp.x);
@@ -119,6 +119,7 @@ public class VideoScript : MonoBehaviour {
 
         playMimicFrame(mimicFrame);
     }
+    //here we use the imageloader (see next point)
     private void playMimicFrame(Vector2Int mimicFrame)
     {
         string frameToPlay = "x" + mimicFrame.x + "y" + mimicFrame.y + ".png";
@@ -126,20 +127,27 @@ public class VideoScript : MonoBehaviour {
 
         imageloader.loadImage(mimicFrame);
     }
-    private int checkRasterForFrame(float vRefUpper, float vRefLower, float vAngle, int numberOfFrames, float spread) //return float frame number
+
+    //This calculates whether the observer is looking in or outside of the rectangle, returning the coordinates for the 
+    //outer frames (if in rectangle, we call function "selectFrameFromRaster()" for selecting correct frames)
+    private int checkRasterForFrame(float vRefUpper, float vRefLower, float vAngle, int numberOfFrames, float spread)
     {
         if (vRefUpper > vRefLower) //raster between 0 - 360 degrees boundaries
         {
-            if ((vAngle < vRefUpper) && (vAngle > vRefLower))
+            if ((vAngle < vRefUpper) && (vAngle > vRefLower)) //INSIDE RASTER
                 return selectFrameFromRaster(vRefUpper, vRefLower, vAngle, numberOfFrames, spread);
-            else
+            else //OUTSIDE RASTER
             {
+                //The next if/else checks whether we turn a complete circle from the back so that we can track whether 
+                //to display looking completely left/down or completely right/up. If we don't check this, we could be
+                //looking left while we turn from the right because we did no track the crossing of the left/down and 
+                //right/up border
                 if (vAngle > vRefUpper)
                 {
                     if ((vAngle - vRefUpper) < ((360 - vAngle) + vRefLower))
-                        return numberOfFrames - 1;
+                        return numberOfFrames - 1; //RETURN LAST FRAME (y: completely right, x: completely down)
                     else
-                        return 0;
+                        return 0; //RETURN FIRST FRAME (y: completely left, x: completely up)
                 }
                 else
                 {
@@ -152,22 +160,25 @@ public class VideoScript : MonoBehaviour {
         }
         else //raster crossing 0 - 360 boundaries
         {
-            if ((vAngle < vRefLower) && (vAngle > vRefUpper))
+            if ((vAngle < vRefLower) && (vAngle > vRefUpper)) //OUTSIDE RASTER
             {
                 if ((vAngle - vRefUpper) < (vRefLower - vAngle))
                     return numberOfFrames - 1;
                 else
                     return 0;
             }
-            else
+            else //INSIDE RASTER
                 return selectFrameFromRaster(vRefUpper, vRefLower, vAngle, numberOfFrames, spread);
         }
     }
+
+    //This function gets called when the observer looks inside the raster (rectangle of the mirror), it tracks the  
+    //headset's angle and converts them into the coordinates for the frames (the named pictures)
     private int selectFrameFromRaster(float vRefUpper, float vRefLower, float vAngle, int numberOfFrames, float spread)
     {
-        if ((vRefUpper > vRefLower) || (vAngle > vRefLower))
+        if ((vRefUpper > vRefLower) || (vAngle > vRefLower)) //When the headset angle **DOES NOT** cross the 360° border
             return numberOfFrames - 1 -(int)((numberOfFrames * (vAngle - vRefLower)) / spread);
-        else
+        else //When the headset angle **DOES** cross the 360° border
         {
             return numberOfFrames - 1 -(int)((numberOfFrames * (vAngle + (360 - vRefLower))) / spread);
         }
@@ -183,5 +194,99 @@ public class VideoScript : MonoBehaviour {
 PICTURE BORDERS
 
 ### <a name="image"></a> Image Loader
+
+Whenever we have calculated the coordinates of the frame to be played with the previous code, we will call upon the imageloader (what is does is explained in [the next point](#overlay)) that connects the coordinates with the correct picture and displays it via an overlay on top of the 360° footage covering the camera.
+
+We do this with next code:
+
+``` javascript
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using System.IO;
+
+public class ImageLoaderScript : MonoBehaviour
+{
+    public Vector2Int imageResolution;
+    public Material overlay;
+
+    Texture2D[,] images;
+    VideoScript vs;
+    Vector2Int frames;
+
+    // Use this for initialization
+    void Start()
+    {
+        vs = GetComponent<VideoScript>();
+        frames = vs.NumberOfFrames;
+        images = new Texture2D[frames.x, frames.y];
+
+        DirectoryInfo d = new DirectoryInfo("Assets/Footage/Mirror/");
+        FileInfo[] Files = d.GetFiles("*.png"); //Getting Image Files
+        foreach (FileInfo file in Files)
+        {
+            string fn = file.Name;
+            string[] t1 = fn.Split('.');
+            //Debug.Log(t1[0]);
+            string[] t2 = t1[0].Split('_');
+
+            int x = int.Parse(t2[0]);
+            int y = int.Parse(t2[1]);
+            //Debug.Log(file.FullName);
+            images[x, y] = LoadPNG(file.FullName);
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+         //since we do not use a manager script for this experiment, we implemented MonoBehaviour on this script. This
+         //way it will setup on start and we can use the public functions, although we do not need this Update() function,
+         //since the public function we be called once a frame in the other script already and only when it needs to be 
+         //called.
+    }
+
+    public void loadImage(Vector2Int xy)
+    {
+        string filename = xy.x.ToString() + "_" + xy.y.ToString() + ".png";
+        string filepath = "Assets/Footage/Mirror/" + filename;
+        //Debug.Log(filepath);
+
+
+        if (images[xy.x, xy.y] != null)
+        {
+            overlay.mainTexture = images[xy.x, xy.y];
+        }
+        else
+        {
+            Debug.Log("This image doesn't exist.");
+        }
+
+    }
+
+    Texture2D LoadPNG(string filePath)
+    {
+
+        Texture2D tex = null;
+        byte[] fileData;
+
+        if (File.Exists(filePath))
+        {
+            Debug.Log("File exists");
+            fileData = File.ReadAllBytes(filePath);
+            tex = new Texture2D(imageResolution.x, imageResolution.y);
+            tex.LoadImage(fileData); //..this will auto-resize the texture dimensions.
+        }
+        else
+        {
+            Debug.Log("FileNotFound");
+        }
+        return tex;
+    }
+}
+
+```
+
 ### <a name="overlay"></a> Overlay Unity
 
+So far we have made everything possible to work this experiment out, except for the actual displaying of the image on top of the 360° footage covering the camera.
