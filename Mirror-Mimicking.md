@@ -5,7 +5,7 @@
      * [Footage](#footage)
      * [Tracking Headset Movement](#track)
      * [Image Loader](#image)
-     * [Overlay Unity](#image)
+     * [Overlay Unity](#overlay)
 
 ## <a name="idea"></a> Idea
 
