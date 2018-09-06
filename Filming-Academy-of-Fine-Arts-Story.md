@@ -50,10 +50,6 @@ We decided to film these four different scenes in different perspectives. This a
 
 In one of the scenes we used the [VR Camera Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Camera-Helmet) to put the observer in the perspective of the artist himself. This resulted in a very interesting experience and really draws you in the handling of the artist creating the painting.
 
-* Edit:
-
-TODO
-
 ### <a name="1"></a>1. Shot tv person dying
 
 ![academy 1](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_1.PNG)
@@ -70,10 +66,6 @@ This was filmed in the large exhibition hall expo while it was getting broken do
 
 We placed the camera between the two works of art so they would both be clearly visible and so that that the screen was not too far away from the camera to see what was being played on the screen. We afterwards asked the artist that made the footage that was being played on the screen so that we then could extract the audio from the file and use it for a clear background sound. Also since the lighting coming from the screen in a dark background was a little too bright, we overlayed the video material on top of the actual screen in the video so that it is more clear to see the footage.
 
-* Edit:
-
-TODO
-
 ### <a name="2"></a>2. Black room window open
 
 ![academy 2](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_2.PNG)
@@ -89,10 +81,6 @@ This black room was a room for photographers studying in the school, where they 
 * Technical:
 
 We searched for an interesting location to put the camera and stared filming for a small amount of time. After we had the footage, we have put some effects in the video (with Adobe After Effects) to make the scene more immersive, since there is nothing happening in the video.
-
-* Edit:
-
-TODO
 
 ### <a name="3"></a>3. Mirror scene fashion department
 
@@ -114,10 +102,6 @@ For the mirror that mimics your movement, we have developed a way that we could 
 
 For further explanation of the execution of this idea and the code, [click here](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/Mirror-Mimicing).
 
-* Edit:
-
-TODO
-
 ### <a name="4"></a>4. Welding scene
 
 ![academy 4](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_4.PNG)
@@ -135,10 +119,6 @@ This was outside on the basement where was a welding station.
 * Technical:
 
 We put the camera on a small see-through box and put it inside the work of art the artist was welding on to protect the camera from the heat and dirt.
-
-* Edit:
-
-TODO
 
 ### <a name="5"></a>5. Time-lapse sculpturing
 
@@ -158,10 +138,6 @@ This time-lapse was taken during a model class in the sculpture department.
 
 Above the model was a plug hanging from the ceiling on which we tied the camera. In this plug we also plugged the camera so that the batteries would not go dead during the filming, since it took a several hours to film the whole session. Filming this session we decided to make a time-lapse, taking a picture every five seconds. This shortened the length of the video drastically (which was favorable) and gave an interesting effect on the process of the model class.
 
-* Edit:
-
-TODO
-
 ### <a name="6"></a>6. Running through corridor
 
 ![academy 6](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_6.jpg)
@@ -179,10 +155,6 @@ This scene was taking in the corridor of the building where the photography clas
 * Technical:
 
 For this we used the [VR Camera Helmet](https://github.com/ImmersiveStorytelling/EPS_Story/wiki/VR-Camera-Helmet) we developed. Putting this on the head of one of the team members, he started running in the corridor.
-
-* Edit:
-
-TODO
 
 ### <a name="7"></a>7. Time-lapse Wintergarden exhibition break off and building
 
@@ -202,10 +174,6 @@ To film this we tied the camera with some rope on the ceiling in which where scr
 
 We also filmed this in time-lapse, taking a picture every 2 seconds. This made it possible to really shorten the video to fit into the video.
 
-* Edit:
-
-TODO
-
 ### <a name="8"></a>8. Winter Garden performance
 
 ![academy 8](https://github.com/ImmersiveStorytelling/EPS_Story/blob/master/Wiki/academy_8.PNG)
@@ -223,7 +191,3 @@ This is filmed at the exhibition hall 'Winter Garden' in the Academy.
 * Technical:
 
 Putting the camera on the side of the exhibition room we had a clear side of the whole performance from one side. But since we showed the performance on both sides, there would be no close wall or anything to be seen. To achieve this we filmed in 180° and stitched it with its mirrored self. So then it could perfectly match, since the connections point would be exactly the same.
-
-* Edit:
-
-TODO
